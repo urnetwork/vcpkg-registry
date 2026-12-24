@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    "nlohmann-json"
+  ],
+  "description": "URnetwork user-space networking SDK with C and C++ interfaces",
+  "homepage": "https://ur.io",
+  "license": "MPL-2.0",
+  "name": "urnetwork",
+  "supports": "(osx | linux | windows) \u0026 (x64 | arm64)",
+  "version-semver": "2026.12.22"
+}

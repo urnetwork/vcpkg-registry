@@ -1,0 +1,47 @@
+{
+  "version": "2026.12.22",
+  "assets": [
+    {
+      "platform": "darwin-amd64",
+      "url": "https://github.com/urnetwork/sdk/releases/download/v2026.12.22-1131888770/URnetworkSdk-C-2026.12.22-darwin-amd64.zip",
+      "archive": "URnetworkSdk-C-2026.12.22-darwin-amd64.zip",
+      "sha256": "4dfda2586284050375d590cbb9560620cc3620a240d39a799d5bc06885a0bd74",
+      "sha512": "22bbb73428873a3d3f4146bf4794c8cf8c510ac9ca8b5438c5136c38e8796fe95f2a8f6cd2bf3ecf5fee9d3b01b3f9cc1af4ce99a2cc8ef05dea7c36bae772e8"
+    },
+    {
+      "platform": "darwin-arm64",
+      "url": "https://github.com/urnetwork/sdk/releases/download/v2026.12.22-1131888770/URnetworkSdk-C-2026.12.22-darwin-arm64.zip",
+      "archive": "URnetworkSdk-C-2026.12.22-darwin-arm64.zip",
+      "sha256": "48f8151b3b4ef2167ddfb23ebecca395797a389ecb2a140dbbac0b40d5b9bb6c",
+      "sha512": "c501e93d80e56e722be879cba2a6a979078a4d89f664453418b86bd270de13d4c8fedc9cc4cd039158160b515f5ce7ccd2f5b33d852eb72e94794f1141fd7ec3"
+    },
+    {
+      "platform": "linux-amd64",
+      "url": "https://github.com/urnetwork/sdk/releases/download/v2026.12.22-1131888770/URnetworkSdk-C-2026.12.22-linux-amd64.zip",
+      "archive": "URnetworkSdk-C-2026.12.22-linux-amd64.zip",
+      "sha256": "1b1b64bc0c0c47b754f5791096d8b6bf6a243d97425ae22d60a722b64a03d917",
+      "sha512": "d890b7f62af885ca1305ac8d3b6020d69c504bfee8abef19ea7e32bdae96744b34686dadf8a5555bb35e77775c47ee6ee1e8fdfe9093110ea325021e5c7f200c"
+    },
+    {
+      "platform": "linux-arm64",
+      "url": "https://github.com/urnetwork/sdk/releases/download/v2026.12.22-1131888770/URnetworkSdk-C-2026.12.22-linux-arm64.zip",
+      "archive": "URnetworkSdk-C-2026.12.22-linux-arm64.zip",
+      "sha256": "4ad24c75884745e7d8ca6af69007462cc1552101443b4b639194d4e18bc7534a",
+      "sha512": "10c5aed93467294e21288b93b5a9b330e2a4cb8f2b987edce2c1a7c92273d23f6259a8aa4acc8e4ac5b9497835506aeaa9222b6c92162da95c059bfe0fcefd57"
+    },
+    {
+      "platform": "windows-amd64",
+      "url": "https://github.com/urnetwork/sdk/releases/download/v2026.12.22-1131888770/URnetworkSdk-C-2026.12.22-windows-amd64.zip",
+      "archive": "URnetworkSdk-C-2026.12.22-windows-amd64.zip",
+      "sha256": "ce633f5b02b68f82f6db6be1eb3d70f54aa2f35b812a5652f37c0cb881517031",
+      "sha512": "75a1da2e69ceb0f0a2692889e1b895f22ef271c2dfb3ca0ee6a972f27e78e72057889514b11c6de79a3fb2696c1917a924e1edd0d950c31d9372e182f768f1f6"
+    },
+    {
+      "platform": "windows-arm64",
+      "url": "https://github.com/urnetwork/sdk/releases/download/v2026.12.22-1131888770/URnetworkSdk-C-2026.12.22-windows-arm64.zip",
+      "archive": "URnetworkSdk-C-2026.12.22-windows-arm64.zip",
+      "sha256": "f874d4e375f8b8041e7956f45ce0291b26b69cfbf2a486a9f265abe1686ec1c5",
+      "sha512": "8aac69be780986cb6df3e6ab27002d8a8287e66c727b2e85cbd4db954b9f0fda738b1ebdd2cc255917491a6a791ad9ba343ebe49c804e9eddbe0a5e634a5d54d"
+    }
+  ]
+}
