@@ -43,12 +43,6 @@ foreach(_ur_i RANGE "${_ur_last}")
     # vcpkg keeps CMake files in share/<port>, one folder nearer to the prefix.
     file(COPY "${SOURCE_PATH}/lib/cmake/${PORT}" DESTINATION "${CURRENT_PACKAGES_DIR}/share")
     vcpkg_replace_string("${CURRENT_PACKAGES_DIR}/share/${PORT}/${PORT}-config.cmake" "/../../.." "/../..")
-    if(VCPKG_TARGET_IS_LINUX)
-      # The library has no name of its own. Without this a program asks for it by
-      # the full path it had on the machine that linked the program.
-      file(APPEND "${CURRENT_PACKAGES_DIR}/share/${PORT}/${PORT}-config.cmake"
-        "set_target_properties(urnetwork::sdk PROPERTIES IMPORTED_NO_SONAME TRUE)\n")
-    endif()
     set(_ur_found TRUE)
   endif()
 endforeach()
