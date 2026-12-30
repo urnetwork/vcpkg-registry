@@ -10,12 +10,12 @@ Open your project's `vcpkg-configuration.json`, or create it with `vcpkg new --a
 {
   "kind": "git",
   "repository": "https://github.com/urnetwork/vcpkg-registry",
-  "baseline": "c64d3f4c0aed85b89fb322ec540888a1b812afac",
+  "baseline": "997623b6803081763bca259b73f561a535c7abb4",
   "packages": ["urnetwork"]
 }
 ```
 
-The baseline is the commit of this repository that has version 2026.12.22.
+The baseline is the commit of this repository that has version 2026.12.30.
 
 Then install the package:
 
